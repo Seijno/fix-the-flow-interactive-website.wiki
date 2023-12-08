@@ -77,3 +77,5 @@ document.getElementById("sideMenu").style.width = "50vw";
 function closeMenu() {
 document.getElementById("sideMenu").style.width = "0";}
 ```
+Dit zorgt ervoor dat de side-menu uitklapt zodra je op de filter knop drukt, ook vouwt het terug zodra je op de close button (kruisje) drukt.
+Om deze functie te maken heb ik w3schools en algemene google forms bekeken om inspiratie te doen.
