@@ -35,7 +35,7 @@ Vind de weg eenvoudig door de site.
 De gebruiker kan artikelen liken/flaggen.
 > Je bent weer een muzikant die graag aan muziek initiatieven wilt mee werken. Je komt op de site, kijkt naar de muziek initiatieven en vind er eentje die past bij jou. Natuurlijk wil je er later op terug komen dus wil je het opslaan/liken. Like een artikel.
 
-## Test feedback Wesley
+### Test feedback Wesley
 Na de taken en scenario's maken heb ik Wesley gevraagd of hij de site voor mij kon testen. De verbeter punten zijn als volgt:
 - [ ] duidelijkere filter menu. Dat maakt de site algemeen duidelijker en voor het menu zelf. Hij wist het al wel maar gaf aan dat hij het niet zou weten zonder zijn ervaring.
 - [ ] Like en report knop ook op de article card i.p.v alleen de mogelijkheid hebben als je op de card klikt.
