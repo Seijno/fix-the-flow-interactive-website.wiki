@@ -21,11 +21,11 @@ Voor deze user test heb ik verschillende criteria wat getest moet worden.
 
 ### scenario's
 Artikelen moeten duidelijk en aantrekkelijk eruit zien/voelen.
->Jij verveelt je, met verder niks te doen de komende weken besluit je om mee te doen met de buurt initiatieven waar de buurt steeds meer over praat.
- Je komt voor het eerst op de site. Jij komt met het idee om buurt initiatieven te bekijken om aan mee te doen. Kijk naar verschillende initiatieven.
+>Jij verveelt je, met verder niks te doen de komende weken besluit je om mee te doen met de buurt initiatieven, bij de site waar de buurt het steeds meer 
+ over heeft. Je komt voor het eerst op de site. Jij komt met het idee om buurt initiatieven te bekijken om aan mee te doen. Kijk naar verschillende initiatieven.
 
 Side menu moet goed openen en netjes blijven.
-> Je komt op de site om naar buurt initiatieven te kijken. Na de artikelen te hebben bekeken besluit je specifieker zoeken naar een bepaalde categorie aangezien jij als muzikant graag wilt zoeken waar jij eventueel nodig bent. Ga naar het filtermenu.
+> Je komt op de site om naar buurt initiatieven te kijken. Na de artikelen te hebben bekeken besluit je om specifieker zoeken naar een bepaalde categorie aangezien jij als muzikant graag wilt zoeken waar jij eventueel nodig bent. Ga naar het filtermenu.
 
 De gebruiker moet het gevoel hebben dat alles te vinden is.
 > Je hebt een lange drukke dag gehad, je bent helemaal op. Toch besluit je even op de site te kijken of er nieuwe artikelen te vinden zijn.
