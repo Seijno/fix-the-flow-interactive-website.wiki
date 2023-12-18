@@ -28,3 +28,6 @@ Een Forward is als je de interactie al verwacht.
 Een Progressive Disclosure is een volgorde/traject binnen een site. Je kan niet naar de een zonder met de ander te interacten.
 
 ![image](https://github.com/Seijno/fix-the-flow-interactive-website/assets/104066080/523114f7-824a-4c7e-9cb4-2b8a2505a386)
+
+### Feedback
+Hiervoor heb ik feedback gevraagd en daaruit blijkt dat ik het goed gemaakt heb. Daarnaast staan op de aangewezen plekken de uitleg die erbij hoort. Ik ben blij met de feedback die ik heb gekregen.
