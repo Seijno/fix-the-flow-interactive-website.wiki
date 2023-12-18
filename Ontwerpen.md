@@ -13,7 +13,7 @@ hierbij zit ook commentaar over hoe ik het ga aanpakken met code
 ![20231011_123710](https://github.com/Seijno/the-client-website/assets/104066080/cb666794-0311-43da-bb20-b99f0631c31d)
 
 ## User Interface Design
-### Feedback
+### Feedback Interactie
 Feedback houd in dat je door een interactie iets terug krijgt, in dit geval:
 
 ![image](https://github.com/Seijno/fix-the-flow-interactive-website/assets/104066080/8b20dc12-1627-4bff-86c0-dfe6a6d8d863)
