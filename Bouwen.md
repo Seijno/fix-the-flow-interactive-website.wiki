@@ -4,7 +4,7 @@ hier is het proces te zien van de ontwikkeling van de site.
 ## HTML structuur
 Bij dit project maak ik veel gebruik van vaste div namen zoals, "main", "nav" en "footer" hier een voorbeeld:
 
-```
+``` HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -44,7 +44,7 @@ Bij dit project maak ik veel gebruik van vaste div namen zoals, "main", "nav" en
 ```
 ## CSS structuur
 Voor css maak ik veel gebruik van vaste componenten:
-```
+``` CSS
 *{
   /* kleur tekst */
   --main-color: #000;
