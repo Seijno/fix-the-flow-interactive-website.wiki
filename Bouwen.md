@@ -64,9 +64,11 @@ Voor css maak ik veel gebruik van vaste componenten:
   --text-center: center;
 }
 ```
-## JS
-Ik gebruik weinig js, enige waar ik het voor gebruik is voor het filter systeem:
-```
+## JS Functies
+Ik gebruik weinig js, enige waar ik het voor gebruik is voor het filter systeem en het like systeem:
+
+### Filter systeem
+``` JS
 document.getElementById("openMenu").addEventListener("click", openMenu);
 document.getElementById("closeMenu").addEventListener("click", closeMenu);
 
@@ -79,3 +81,15 @@ document.getElementById("sideMenu").style.width = "0";}
 ```
 Dit zorgt ervoor dat de side-menu uitklapt zodra je op de filter knop drukt, ook vouwt het terug zodra je op de close button (kruisje) drukt.
 Om deze functie te maken heb ik [W3 schools](https://www.w3schools.com/howto/howto_js_sidenav.asp) en algemene google forms bekeken om inspiratie te doen. Daarnaast heb ik feedback gekregen over de JS van de tweede jaars en had ik geen opmerkingen gekregen. (goede feedback dus)
+
+### Like systeem
+
+``` JS
+//like systeem
+const change = document.querySelector('#likebtn');
+change.addEventListener('click', likeChange);
+function likeChange() {
+  change.classList.toggle('changeBtn');
+}
+```
+Dit zorgt ervoor dat zodra je op de like knop drukt het de kleur gaat aanpassen van grijs (default) naar rood. Dit heb ik geleerd door de lessen op school te volgen en te oefenen.
