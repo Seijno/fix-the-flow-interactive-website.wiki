@@ -34,3 +34,19 @@ Vorige keer liet ik de basis layout zien van de site, dit keer ging ik meer in o
 ### Reflectie
 Ik ben blij met de feedback die ik heb gekregen, het is een stuk specifieker als de vorige keer.
 Mijn plan is om in de komende week de feedback punten te benoemen en aan te passen zoals het veranderen van de "tag" naar "categorie". Verder ga ik nog een keer ontwerpen zodat ik misschien op betere pagina's kom.
+
+# Review/Feedback met eindgebruikers
+
+Voor deze review hadden we op locatie vijf personen waarvan 3 eindgebruikers.
+
+## Review 
+Na mijn presentatie waren de gast heren zeer tevreden. Ze vonden het goed overzichtelijk en duidelijk.
+Zelf was ik ook blij met mijn presentatie, het verliep goed en heb alles kunnen laten zien wat ik wilde laten zien.
+
+## Feedback
+Ookal was er niet echt concreete feedback voor mijn site zelf, toch was er een vraag naar fucties/Q&A. De benoemde functies waren:
+
+* Hoeveel personen hebben zich al aangemeld?
+* Links naar externe sites van initiatieven/andere innitiatief platforms. 
+* Kalender met upcoming evenementen.
+* succes verhalen van geslaagde initiatieven.
